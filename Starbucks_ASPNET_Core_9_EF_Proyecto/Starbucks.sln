@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Starbucks.API", "src\Starbucks.API\Starbucks.API.csproj", "{6A0F4F35-6ED3-4FE8-A430-73A9A60C3E7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Starbucks.Application", "src\Starbucks.Application\Starbucks.Application.csproj", "{A0C5B0E3-7F35-4F59-B4EF-813E9E045204}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Starbucks.Domain", "src\Starbucks.Domain\Starbucks.Domain.csproj", "{42B24D5C-F6E2-4710-A926-543B3EBC171B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Starbucks.Persistence", "src\Starbucks.Persistence\Starbucks.Persistence.csproj", "{4B4903B2-88B0-4759-8E47-189D891C0D67}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A0F4F35-6ED3-4FE8-A430-73A9A60C3E7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A0F4F35-6ED3-4FE8-A430-73A9A60C3E7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A0F4F35-6ED3-4FE8-A430-73A9A60C3E7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A0F4F35-6ED3-4FE8-A430-73A9A60C3E7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0C5B0E3-7F35-4F59-B4EF-813E9E045204}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0C5B0E3-7F35-4F59-B4EF-813E9E045204}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0C5B0E3-7F35-4F59-B4EF-813E9E045204}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0C5B0E3-7F35-4F59-B4EF-813E9E045204}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42B24D5C-F6E2-4710-A926-543B3EBC171B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42B24D5C-F6E2-4710-A926-543B3EBC171B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42B24D5C-F6E2-4710-A926-543B3EBC171B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42B24D5C-F6E2-4710-A926-543B3EBC171B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B4903B2-88B0-4759-8E47-189D891C0D67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B4903B2-88B0-4759-8E47-189D891C0D67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B4903B2-88B0-4759-8E47-189D891C0D67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B4903B2-88B0-4759-8E47-189D891C0D67}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
